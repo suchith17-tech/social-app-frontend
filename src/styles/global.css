@@ -1,0 +1,29 @@
+/* src/styles/global.css */
+
+/* Light gray background for the whole app */
+body {
+    background-color: #e9ecef;
+
+    font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* Make all Bootstrap cards slightly rounded and shadowed */
+.card {
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Make buttons slightly rounded */
+.btn {
+    border-radius: 6px;
+}
+
+/* Optional: give spacing to containers */
+.container {
+    max-width: 900px;
+}
+
+/* Make headings bolder */
+h3, h4, h5 {
+    font-weight: 600;
+}
